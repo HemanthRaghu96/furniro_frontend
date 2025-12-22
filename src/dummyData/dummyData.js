@@ -1,0 +1,68 @@
+import dummyImage from "../assets/dummyProduct.png";
+
+export let products = [
+  {
+    id: 1,
+    name: "Wooden Chair",
+    image: dummyImage,
+    price: 3499,
+    discount: 15,
+    category: "dining",
+  },
+  {
+    id: 2,
+    name: "Sofa Set",
+    image: dummyImage,
+    price: 18999,
+    discount: 20,
+    category: "living",
+  },
+  {
+    id: 3,
+    name: "Bed Frame",
+    image: dummyImage,
+    price: 15999,
+    discount: 12,
+    category: "bedroom",
+  },
+  {
+    id: 4,
+    name: "Dining Table",
+    image: dummyImage,
+    price: 11999,
+    discount: 18,
+    category: "dining",
+  },
+  {
+    id: 5,
+    name: "Recliner Sofa",
+    image: dummyImage,
+    price: 24999,
+    discount: 10,
+    category: "living",
+  },
+  {
+    id: 6,
+    name: "Wardrobe",
+    image: dummyImage,
+    price: 13999,
+    discount: 22,
+    category: "bedroom",
+  },
+  {
+    id: 7,
+    name: "Office Chair",
+    image: dummyImage,
+    price: 4999,
+    discount: 8,
+    category: "dining",
+  },
+  {
+    id: 8,
+    name: "Coffee Table",
+    image: dummyImage,
+    price: 6999,
+    discount: 14,
+    category: "living",
+  },
+];
